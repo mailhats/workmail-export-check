@@ -1,0 +1,43 @@
+{
+  "name": "workmail-export-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to inspect MX, Amazon WorkMail routing, SPF, DMARC, and DKIM DNS records before the March 31, 2027 WorkMail retirement.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "workmail-export-check": "./bin/workmail-export-check.mjs"
+  },
+  "exports": {
+    ".": "./src/audit.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "workmail",
+    "amazon-workmail",
+    "email",
+    "dns",
+    "mx",
+    "spf",
+    "dkim",
+    "dmarc",
+    "migration",
+    "ses"
+  ],
+  "author": "Justin Cahoon <hello@mailhats.com>",
+  "homepage": "https://mailhats.com/leaving-workmail",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mailhats/workmail-export-check.git"
+  }
+}
