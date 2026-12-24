@@ -2,7 +2,7 @@
 
 Zero-dependency Node.js CLI that inspects live email DNS records (MX, Amazon WorkMail inbound and autodiscover routing, SPF, DMARC, and optional DKIM selectors) so you can inventory custom domains before migrating off Amazon WorkMail (end of support: March 31, 2027) or Gmail POP retrieval (January 2027).
 
-Built by [Mailhats](https://mailhats.com). A web version of the same lookup runs at [mailhats.com/email-dns-checker](https://mailhats.com/email-dns-checker), alongside the printable 10-step WorkMail migration checklist at [mailhats.com/leaving-workmail](https://mailhats.com/leaving-workmail).
+Built by [Mailhats](https://mailhats.com). A web version of the same lookup runs at [mailhats.com/email-dns-checker](https://mailhats.com/email-dns-checker), alongside the printable 10-step WorkMail migration checklist at [mailhats.com/leaving-workmail](https://mailhats.com/leaving-workmail) and the AWS `StartMailboxExportJob` S3 export walkthrough at [mailhats.com/workmail-export](https://mailhats.com/workmail-export).
 
 ## Usage
 
